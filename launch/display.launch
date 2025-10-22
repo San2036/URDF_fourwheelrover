@@ -1,0 +1,5 @@
+<launch>
+  <param name="robot_description" command="$(find xacro)/xacro $(find four_wheel_rover)/urdf/four_wheel_rover.urdf" />
+  <node name="rviz" pkg="rviz" type="rviz" output="screen"/>
+  <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher" output="screen"/>
+</launch>
